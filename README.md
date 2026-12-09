@@ -1,1 +1,1 @@
-- 👋 Hi, I’m @kaaleksandr
+Hi, I’m @kaaleksandr
