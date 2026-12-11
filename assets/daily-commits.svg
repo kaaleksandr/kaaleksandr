@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="248" viewBox="0 0 760 248" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+  <title id="title">Daily commits</title>
+  <desc id="description">Default-branch commits attributed to @kaaleksandr by day in UTC. Nov 27: 0, Nov 28: 0, Nov 29: 0, Nov 30: 0, Dec 01: 0, Dec 02: 0, Dec 03: 0, Dec 04: 0, Dec 05: 0, Dec 06: 0, Dec 07: 8, Dec 08: 11, Dec 09: 14, Dec 10: 5</desc>
+  <rect x="1" y="1" width="758" height="246" rx="16" fill="#101a2b" stroke="#334764"/>
+  <g fill="#f3f7ff">
+    <text x="26" y="38" font-size="24" font-weight="700">Daily commits</text>
+    <text x="26" y="62" fill="#b9c9de" font-size="15">Default branches of five featured projects · 14 days through Dec 10, 2026 UTC</text>
+    <text x="734" y="38" text-anchor="end" fill="#59e1cc" font-size="24" font-weight="700">38</text>
+    <text x="734" y="62" text-anchor="end" fill="#b9c9de" font-size="14">total commits</text>
+    <path d="M26 200H734 M26 151H734 M26 102H734" stroke="#334764" fill="none"/>
+    <text x="51.29" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="51.29" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Nov 27</text>
+    <text x="101.86" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="101.86" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Nov 28</text>
+    <text x="152.43" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="152.43" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Nov 29</text>
+    <text x="203.00" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="203.00" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Nov 30</text>
+    <text x="253.57" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="253.57" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 01</text>
+    <text x="304.14" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="304.14" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 02</text>
+    <text x="354.71" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="354.71" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 03</text>
+    <text x="405.29" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="405.29" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 04</text>
+    <text x="455.86" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="455.86" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 05</text>
+    <text x="506.43" y="193.00" text-anchor="middle" font-size="14">0</text>
+    <text x="506.43" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 06</text>
+    <rect x="539.00" y="144.00" width="36" height="56.00" rx="3" fill="#59e1cc"/>
+    <text x="557.00" y="137.00" text-anchor="middle" font-size="14">8</text>
+    <text x="557.00" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 07</text>
+    <rect x="589.57" y="123.00" width="36" height="77.00" rx="3" fill="#59e1cc"/>
+    <text x="607.57" y="116.00" text-anchor="middle" font-size="14">11</text>
+    <text x="607.57" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 08</text>
+    <rect x="640.14" y="102.00" width="36" height="98.00" rx="3" fill="#59e1cc"/>
+    <text x="658.14" y="95.00" text-anchor="middle" font-size="14">14</text>
+    <text x="658.14" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 09</text>
+    <rect x="690.71" y="165.00" width="36" height="35.00" rx="3" fill="#59e1cc"/>
+    <text x="708.71" y="158.00" text-anchor="middle" font-size="14">5</text>
+    <text x="708.71" y="224" text-anchor="middle" fill="#b9c9de" font-size="12">Dec 10</text>
+  </g>
+</svg>
