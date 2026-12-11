@@ -1,15 +1,15 @@
-# Привет, я @kaaleksandr
+# Hi, I'm @kaaleksandr
 
-Пишу на Go, C и C++. Здесь я публикую утилиты для Windows, инструменты для разработчиков и эксперименты с интерфейсами.
+I write Go, C, and C++. Here I share Windows utilities, developer tools, and UI experiments.
 
-## Проекты
+## Projects
 
-| Проект | Что делает |
+| Project | Description |
 | --- | --- |
-| [**tactikui**](https://github.com/kaaleksandr/tactikui) | Библиотека интерфейсов для C и C++ на базе SDL3. |
-| [**pomodomer**](https://github.com/kaaleksandr/pomodomer) | Настольный таймер для Windows на C++. |
-| [**dotnetversionsgo**](https://github.com/kaaleksandr/dotnetversionsgo) | Утилита на Go для просмотра установленных версий .NET Framework, SDK и сред выполнения .NET в Windows. [Скачать](https://github.com/kaaleksandr/dotnetversionsgo/releases). |
-| [**tactik-vscode-csv-viewer**](https://github.com/kaaleksandr/tactik-vscode-csv-viewer) | Расширение VS Code для просмотра CSV и TSV с подсветкой или в виде таблицы с поиском и сортировкой. |
-| [**PravScheduler**](https://github.com/kaaleksandr/PravScheduler) | Приложение на Go, которое составляет расписание православных богослужений по данным days.pravoslavie.ru. |
+| [**tactikui**](https://github.com/kaaleksandr/tactikui) | A UI library for C and C++ built on SDL3. |
+| [**pomodomer**](https://github.com/kaaleksandr/pomodomer) | A Windows desktop timer written in C++. |
+| [**dotnetversionsgo**](https://github.com/kaaleksandr/dotnetversionsgo) | A Go utility that lists installed .NET Framework versions, .NET SDKs, and .NET runtimes on Windows. [Download](https://github.com/kaaleksandr/dotnetversionsgo/releases). |
+| [**tactik-vscode-csv-viewer**](https://github.com/kaaleksandr/tactik-vscode-csv-viewer) | A VS Code extension for viewing CSV and TSV files as color-coded text or in a searchable, sortable table. |
+| [**PravScheduler**](https://github.com/kaaleksandr/PravScheduler) | A Go application that compiles a schedule of Orthodox church services using data from days.pravoslavie.ru. |
 
-[Все репозитории на GitHub](https://github.com/kaaleksandr?tab=repositories)
+[View all repositories on GitHub](https://github.com/kaaleksandr?tab=repositories)
