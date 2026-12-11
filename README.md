@@ -1,6 +1,6 @@
 # Hi, I'm @kaaleksandr
 
-I build desktop software and developer tools, from an SDL3 widget library to utilities for Windows, .NET, and VS Code.
+I build desktop software and developer tools, from an UI kit library to utilities for Windows, .NET, and VS Code.
 
 ## Selected work
 
@@ -14,11 +14,11 @@ A desktop widget library for C and C++ on Windows and Linux. It uses SDL3 for wi
 
 A VS Code extension that opens CSV and TSV files as color-coded text or as a searchable, sortable table. [Download the extension](https://github.com/kaaleksandr/tactik-vscode-csv-viewer/releases)
 
-| More projects | What you can do with them | Releases |
-| --- | --- | --- |
-| [**Pomodomer**](https://github.com/kaaleksandr/pomodomer) | Run focus sessions from the Windows system tray and track your daily focus time. | [Download](https://github.com/kaaleksandr/pomodomer/releases) |
+| More projects                                                           | What you can do with them                                                                           | Releases                                                             |
+| ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| [**Pomodomer**](https://github.com/kaaleksandr/pomodomer)               | Run focus sessions from the Windows system tray and track your daily focus time.                    | [Download](https://github.com/kaaleksandr/pomodomer/releases)        |
 | [**dotnetversionsgo**](https://github.com/kaaleksandr/dotnetversionsgo) | Find installed .NET Framework versions, .NET SDKs, and .NET runtimes from the Windows command line. | [Download](https://github.com/kaaleksandr/dotnetversionsgo/releases) |
-| [**PravScheduler**](https://github.com/kaaleksandr/PravScheduler) | Compile schedules for Orthodox church services using data from days.pravoslavie.ru. | [Download](https://github.com/kaaleksandr/PravScheduler/releases) |
+| [**PravScheduler**](https://github.com/kaaleksandr/PravScheduler)       | Compile schedules for Orthodox church services using data from days.pravoslavie.ru.                 | [Download](https://github.com/kaaleksandr/PravScheduler/releases)    |
 
 [Browse all repositories](https://github.com/kaaleksandr?tab=repositories)
 
