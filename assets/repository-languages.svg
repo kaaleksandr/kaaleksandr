@@ -1,47 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title description" font-family="Consolas, 'Liberation Mono', monospace">
   <title id="title">Languages by project</title>
   <desc id="description">tactikui: C 87.6%, C++ 9.0%, Other 3.4%. tactik-vscode-csv-viewer: JavaScript 87.0%, Other 13.0%. pomodomer: C++ 90.0%, Other 9.4%, C 0.6%. dotnetversionsgo: Go 89.8%, Other 10.2%. PravScheduler: Go 55.9%, Other 31.0%, JavaScript 13.1%</desc>
-  <rect x="1" y="1" width="758" height="296" rx="16" fill="#101a2b" stroke="#334764"/>
-  <g fill="#f3f7ff">
-    <text x="26" y="38" font-size="24" font-weight="700">Languages by project</text>
-    <text x="26" y="62" fill="#b9c9de" font-size="15">Share of source bytes within each repository · GitHub Linguist</text>
-    <text x="26" y="98" font-size="14">tactikui</text>
-    <rect x="222" y="85" width="365" height="16" rx="3" fill="#334764"/>
-    <rect x="222.00" y="85" width="319.67" height="16" fill="#81a9ff"/>
-    <rect x="541.67" y="85" width="32.95" height="16" fill="#c0a3ff"/>
-    <rect x="574.62" y="85" width="12.38" height="16" fill="#586c88"/>
-    <text x="734" y="98" text-anchor="end" font-size="14">C 88%</text>
-    <text x="26" y="132" font-size="14">tactik-vscode-csv-viewer</text>
-    <rect x="222" y="119" width="365" height="16" rx="3" fill="#334764"/>
-    <rect x="222.00" y="119" width="317.70" height="16" fill="#ffd578"/>
-    <rect x="539.70" y="119" width="47.30" height="16" fill="#586c88"/>
-    <text x="734" y="132" text-anchor="end" font-size="14">JavaScript 87%</text>
-    <text x="26" y="166" font-size="14">pomodomer</text>
-    <rect x="222" y="153" width="365" height="16" rx="3" fill="#334764"/>
-    <rect x="222.00" y="153" width="2.31" height="16" fill="#81a9ff"/>
-    <rect x="224.31" y="153" width="328.53" height="16" fill="#c0a3ff"/>
-    <rect x="552.84" y="153" width="34.16" height="16" fill="#586c88"/>
-    <text x="734" y="166" text-anchor="end" font-size="14">C++ 90%</text>
-    <text x="26" y="200" font-size="14">dotnetversionsgo</text>
-    <rect x="222" y="187" width="365" height="16" rx="3" fill="#334764"/>
-    <rect x="222.00" y="187" width="327.76" height="16" fill="#59e1cc"/>
-    <rect x="549.76" y="187" width="37.24" height="16" fill="#586c88"/>
-    <text x="734" y="200" text-anchor="end" font-size="14">Go 90%</text>
-    <text x="26" y="234" font-size="14">PravScheduler</text>
-    <rect x="222" y="221" width="365" height="16" rx="3" fill="#334764"/>
-    <rect x="222.00" y="221" width="204.01" height="16" fill="#59e1cc"/>
-    <rect x="426.01" y="221" width="47.86" height="16" fill="#ffd578"/>
-    <rect x="473.87" y="221" width="113.13" height="16" fill="#586c88"/>
-    <text x="734" y="234" text-anchor="end" font-size="14">Go 56%</text>
-    <rect x="26" y="263" width="12" height="12" rx="2" fill="#81a9ff"/>
-    <text x="45" y="274" fill="#b9c9de" font-size="14">C</text>
-    <rect x="93" y="263" width="12" height="12" rx="2" fill="#c0a3ff"/>
-    <text x="112" y="274" fill="#b9c9de" font-size="14">C++</text>
-    <rect x="176" y="263" width="12" height="12" rx="2" fill="#59e1cc"/>
-    <text x="195" y="274" fill="#b9c9de" font-size="14">Go</text>
-    <rect x="247" y="263" width="12" height="12" rx="2" fill="#ffd578"/>
-    <text x="266" y="274" fill="#b9c9de" font-size="14">JavaScript</text>
-    <rect x="372" y="263" width="12" height="12" rx="2" fill="#586c88"/>
-    <text x="391" y="274" fill="#b9c9de" font-size="14">Other</text>
+  <defs>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <path d="M19 0H0V19" fill="none" stroke="#606c51" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="3" height="10" fill="#aa905d"/>
+    </pattern>
+  </defs>
+  <path d="M18 1H742L759 18V362L742 379H18L1 362V18Z" fill="#161c16" stroke="#64704f"/>
+  <path d="M18 1H742L759 18V362L742 379H18L1 362V18Z" fill="url(#grid)"/>
+  <path d="M12 35V20L20 12H49 M748 35V20L740 12H711 M12 345V360L20 368H49 M748 345V360L740 368H711" fill="none" stroke="#cfac65" stroke-width="2"/>
+  <path d="M30 90H730 M30 324H730" fill="none" stroke="#566148"/>
+  <path d="M656 35H729V57H641Z" fill="url(#hatch)" stroke="#776744"/>
+  <g fill="#e7ecd9">
+    <text x="30" y="52" font-size="25" font-weight="700" letter-spacing="2">LANGUAGES BY PROJECT</text>
+    <text x="30" y="75" fill="#b9c3aa" font-size="13">Share of source bytes within each repository · GitHub Linguist</text>
+    <text x="30" y="119" fill="#d2bd8c" font-size="12" letter-spacing="1">REPOSITORY</text>
+    <text x="729" y="119" text-anchor="end" fill="#d2bd8c" font-size="12" letter-spacing="1">TOP LANGUAGE</text>
+    <text x="30" y="156" font-size="15">tactikui</text>
+    <rect x="254" y="142" width="340" height="18" fill="#30372b" stroke="#525d47"/>
+    <rect x="254.00" y="142" width="297.78" height="18" fill="#a7bd76"/>
+    <rect x="551.78" y="142" width="30.69" height="18" fill="#ded2ab"/>
+    <rect x="582.47" y="142" width="11.53" height="18" fill="#58614c"/>
+    <text x="729" y="156" text-anchor="end" fill="#efcf91" font-size="14" font-weight="700">C 88%</text>
+    <text x="30" y="191" font-size="15">tactik-vscode-csv-viewer</text>
+    <rect x="254" y="177" width="340" height="18" fill="#30372b" stroke="#525d47"/>
+    <rect x="254.00" y="177" width="295.94" height="18" fill="#efb35f"/>
+    <rect x="549.94" y="177" width="44.06" height="18" fill="#58614c"/>
+    <text x="729" y="191" text-anchor="end" fill="#efcf91" font-size="14" font-weight="700">JavaScript 87%</text>
+    <text x="30" y="226" font-size="15">pomodomer</text>
+    <rect x="254" y="212" width="340" height="18" fill="#30372b" stroke="#525d47"/>
+    <rect x="254.00" y="212" width="2.15" height="18" fill="#a7bd76"/>
+    <rect x="256.15" y="212" width="306.03" height="18" fill="#ded2ab"/>
+    <rect x="562.18" y="212" width="31.82" height="18" fill="#58614c"/>
+    <text x="729" y="226" text-anchor="end" fill="#efcf91" font-size="14" font-weight="700">C++ 90%</text>
+    <text x="30" y="261" font-size="15">dotnetversionsgo</text>
+    <rect x="254" y="247" width="340" height="18" fill="#30372b" stroke="#525d47"/>
+    <rect x="254.00" y="247" width="305.31" height="18" fill="#75b5ac"/>
+    <rect x="559.31" y="247" width="34.69" height="18" fill="#58614c"/>
+    <text x="729" y="261" text-anchor="end" fill="#efcf91" font-size="14" font-weight="700">Go 90%</text>
+    <text x="30" y="296" font-size="15">PravScheduler</text>
+    <rect x="254" y="282" width="340" height="18" fill="#30372b" stroke="#525d47"/>
+    <rect x="254.00" y="282" width="190.03" height="18" fill="#75b5ac"/>
+    <rect x="444.03" y="282" width="44.58" height="18" fill="#efb35f"/>
+    <rect x="488.62" y="282" width="105.38" height="18" fill="#58614c"/>
+    <text x="729" y="296" text-anchor="end" fill="#efcf91" font-size="14" font-weight="700">Go 56%</text>
+    <path d="M254 128V309" stroke="#adb799" stroke-opacity=".23"/>
+    <text x="254" y="119" text-anchor="middle" fill="#b9c3aa" font-size="12">0%</text>
+    <path d="M339 128V309" stroke="#adb799" stroke-opacity=".23"/>
+    <text x="339" y="119" text-anchor="middle" fill="#b9c3aa" font-size="12">25%</text>
+    <path d="M424 128V309" stroke="#adb799" stroke-opacity=".23"/>
+    <text x="424" y="119" text-anchor="middle" fill="#b9c3aa" font-size="12">50%</text>
+    <path d="M509 128V309" stroke="#adb799" stroke-opacity=".23"/>
+    <text x="509" y="119" text-anchor="middle" fill="#b9c3aa" font-size="12">75%</text>
+    <path d="M594 128V309" stroke="#adb799" stroke-opacity=".23"/>
+    <text x="594" y="119" text-anchor="middle" fill="#b9c3aa" font-size="12">100%</text>
+    <rect x="30" y="341" width="12" height="12" fill="#a7bd76" stroke="#7d876e"/>
+    <text x="50" y="352" fill="#d0d6c3" font-size="13">C</text>
+    <rect x="94" y="341" width="12" height="12" fill="#ded2ab" stroke="#7d876e"/>
+    <text x="114" y="352" fill="#d0d6c3" font-size="13">C++</text>
+    <rect x="172" y="341" width="12" height="12" fill="#75b5ac" stroke="#7d876e"/>
+    <text x="192" y="352" fill="#d0d6c3" font-size="13">Go</text>
+    <rect x="240" y="341" width="12" height="12" fill="#efb35f" stroke="#7d876e"/>
+    <text x="260" y="352" fill="#d0d6c3" font-size="13">JavaScript</text>
+    <rect x="369" y="341" width="12" height="12" fill="#58614c" stroke="#7d876e"/>
+    <text x="389" y="352" fill="#d0d6c3" font-size="13">Other</text>
   </g>
 </svg>

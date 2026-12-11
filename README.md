@@ -22,10 +22,8 @@ A VS Code extension that opens CSV and TSV files as color-coded text or as a sea
 
 [Browse all repositories](https://github.com/kaaleksandr?tab=repositories)
 
-## Repository activity
-
-![Daily default-branch commits by kaaleksandr across the five featured projects](assets/daily-commits.svg)
+## Repository languages
 
 ![Language breakdown by source bytes for each of the five featured projects](assets/repository-languages.svg)
 
-Charts use public GitHub data and refresh weekly.
+The chart uses public GitHub data and refreshes weekly.
